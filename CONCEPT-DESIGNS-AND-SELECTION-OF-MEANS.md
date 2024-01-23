@@ -58,9 +58,17 @@ SELECTED CONCEPT
 
 [CONCEPT DESIGNS AND SELECTION OF MEANS](https://github.com/A-Division-2023-24-Odd/Repo-04/wiki/CONCEPT-DESIGNS-AND-SELECTION-OF-MEANS)
 [CONCEPT 1]
+
+
 [CONCEPT 2]
+
+
 [CONCEPT 3]
+
+
 [CONCEPT 4]
+
+
 
 [SELECTED CONCEPT]
 ![WhatsApp Image 2024-01-24 at 01 17 20_31fc13e4](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145250565/2c62b6d3-9af5-4325-b6ce-c7cf19b47f0e)

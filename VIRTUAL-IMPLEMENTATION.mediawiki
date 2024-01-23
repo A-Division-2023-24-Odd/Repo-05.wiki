@@ -1,0 +1,69 @@
+3D MODEL
+LOADER
+1. SIDE VIEW
+
+2. SIDE VIEW
+
+3.SIDE VIEW
+![WhatsApp Image 2024-01-24 at 01 47 51_19702fd3](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145250565/80e9f1e1-333e-4309-848a-12efda56d682)
+
+4.FINAL ASSEMLBLY
+
+
+Indication unit
+indication case
+image
+
+Final Indication case 
+image
+
+
+crushing unit
+1. Piston
+Screenshot 2023-11-20 004404
+
+Piston clip
+image
+
+ 3. Linkage (1)
+image
+
+Short linkage
+image
+
+Bolt
+image
+
+COMPLETE PISTON
+Screenshot 2023-11-20 012113
+
+Disposal unit
+BIN
+
+image
+
+6.2 CIRCUIT DIAGRAM
+Indication unit
+image
+
+Sensing unit
+image
+
+Actuator
+image
+
+Complete cicuit
+image
+
+6.3FLOW CHART
+Flow chart of handling unit
+image
+
+Flow chart of storage unit
+image
+
+Flow chart of indication unit
+image
+
+Flow chart of disposal unit
+image

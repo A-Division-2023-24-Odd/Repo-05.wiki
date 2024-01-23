@@ -1,11 +1,12 @@
 3D MODEL
 LOADER
 1. SIDE VIEW
+![WhatsApp Image 2024-01-24 at 01 42 04_bc1f9664](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/e60d188c-115d-4ce0-96b6-2fd7a6e30371)
 
 2. SIDE VIEW
 
+
 3.SIDE VIEW
-![WhatsApp Image 2024-01-24 at 01 47 51_19702fd3](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145250565/80e9f1e1-333e-4309-848a-12efda56d682)
 
 4.FINAL ASSEMLBLY
 

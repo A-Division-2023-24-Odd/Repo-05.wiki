@@ -56,31 +56,46 @@ COMPLETE PISTON
 
 Disposal unit
 BIN
+![WhatsApp Image 2024-01-24 at 02 18 42_3348ac7c](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/0d34e9e8-0c99-4f1c-a4e9-51d0b6868124)
+
 
 image
 
 6.2 CIRCUIT DIAGRAM
 Indication unit
-image
+![WhatsApp Image 2024-01-24 at 02 18 44_41f084fc](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/707928d9-aeb7-48ab-884c-6cab47e95710)
+
 
 Sensing unit
 image
+![WhatsApp Image 2024-01-24 at 02 19 40_f204fdeb](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/56ed7cb5-b8db-468f-9615-e77c6e6ef9f9)
+
 
 Actuator
 image
+![WhatsApp Image 2024-01-24 at 02 20 28_67806d99](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/75ac85e2-30bb-4521-adcf-b56497f9743a)
+
 
 Complete cicuit
 image
+![WhatsApp Image 2024-01-24 at 02 20 47_dac1d743](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/7dbae6de-437a-4179-af08-37d5d57d0a44)
+
 
 6.3FLOW CHART
 Flow chart of handling unit
-image
+![WhatsApp Image 2024-01-24 at 02 21 25_cc50c20c](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/9cc526a5-ef90-455e-87e4-1c31d7b45f77)
+
 
 Flow chart of storage unit
 image
+![WhatsApp Image 2024-01-24 at 02 21 38_88927ea7](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/846dc3a0-36fa-4f7a-a0f1-bcf5d728bcaf)
+
 
 Flow chart of indication unit
 image
+![WhatsApp Image 2024-01-24 at 02 21 52_a537e5a4](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/eca9790c-fb08-49f7-aff0-9dd5acc6ade0)
+
 
 Flow chart of disposal unit
 image
+![WhatsApp Image 2024-01-24 at 02 22 22_267a97bc](https://github.com/A-Division-2023-24-Odd/Repo-05/assets/145955898/6a9e6bc3-bf5b-4dd5-ad5e-9d7ee511b3c5)

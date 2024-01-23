@@ -1,1 +1,14 @@
-DVC
+SPRINTS PARTS WISE
+
+1. SPRINT 1
+
+
+2. SPRINT 2
+
+
+
+3. SPRINT 3
+
+
+
+4. FINAL..
